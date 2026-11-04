@@ -29,7 +29,7 @@ public class PlayerScript : MonoBehaviour
     public int Score = 0;
 
     //health
-    public int Health = 2;
+    public int Health = 4;
 
     //This allows the player to jump
     public float jumpForce = 5f;
@@ -109,8 +109,8 @@ public class PlayerScript : MonoBehaviour
         //If it does...
         if (other.gameObject.CompareTag("Hazard"))
         
-            //Run your 'you lose' function!
-            UpdateHealth(-1);
+            //Run your damage function!
+            UpdateHealth(-2);
         if (Health <= 0)
         {
             Die();
