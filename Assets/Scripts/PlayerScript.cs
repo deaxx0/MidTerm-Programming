@@ -29,7 +29,7 @@ public class PlayerScript : MonoBehaviour
     public int Score = 0;
 
     //health
-    public int Health = 3;
+    public int Health = 2;
 
     //This allows the player to jump
     public float jumpForce = 5f;
